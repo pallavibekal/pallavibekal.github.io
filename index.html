@@ -40,6 +40,7 @@
       <a class="mark" href="#top">Pallavi Krishna</a>
       <nav aria-label="Main">
         <a href="#work">Work</a>
+        <a href="#dashboards">Dashboards</a>
         <a href="#research">Research</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
@@ -205,6 +206,57 @@
         </div>
       </section>
 
+      <section id="dashboards" aria-labelledby="dashboards-h">
+        <h2 id="dashboards-h">Dashboards</h2>
+        <p class="section-intro">Interactive tools I built. The Mars dashboards use public data from the Emirates Mars Mission. The airline dashboards use synthetic data.</p>
+
+        <div class="group">
+          <h3>Mars observation coverage</h3>
+          <p class="context">Public EMIRS data from the Emirates Mars Mission. Ls is the angle that marks the Martian season.</p>
+          <div class="group-body">
+            <article class="embed">
+              <h4>Which 20 degrees of Ls give the best day and night coverage?</h4>
+              <p class="desc">Slide a 20-degree window through the Martian year to see how much of the planet between 50&deg;S and 50&deg;N EMIRS observed by day and by night. The buttons jump to the best window for each season. I used it to choose the seasons for comparing observations with a climate model.</p>
+              <div class="tabs" role="group" aria-label="Choose a Martian year">
+                <button type="button" class="tab" data-src="dashboards/ls_window_slider_my36.html" aria-pressed="true">Mars year 36</button>
+                <button type="button" class="tab" data-src="dashboards/ls_window_slider_my37.html" aria-pressed="false">Mars year 37</button>
+                <button type="button" class="tab" data-src="dashboards/ls_window_slider_my38.html" aria-pressed="false">Mars year 38</button>
+              </div>
+              <div class="frame-scroll"><iframe id="slider-frame" class="frame tall" title="Interactive Ls window slider for EMIRS coverage" sandbox="allow-scripts" loading="lazy" src="dashboards/ls_window_slider_my36.html"></iframe></div>
+              <p class="swipe">On a phone, swipe sideways inside the dashboard to see all of it.</p>
+              <p class="alt"><a id="slider-open" href="dashboards/ls_window_slider_my36.html">Open this dashboard on its own page</a></p>
+            </article>
+
+            <article class="embed">
+              <h4>EMIRS surface temperature on a globe</h4>
+              <p class="desc">Surface temperature in Mars year 37 for Ls 0 to 20 degrees, by day, on a globe you can rotate and zoom.</p>
+              <div class="frame-gate" id="globe-gate">
+                <button type="button" class="load" id="globe-load">Load the interactive globe (6 MB)</button>
+              </div>
+              <p class="alt"><a href="dashboards/emirs_globe.html">Open the globe on its own page</a></p>
+            </article>
+          </div>
+        </div>
+
+        <div class="group">
+          <h3>Airline revenue management</h3>
+          <p class="context">Synthetic demand. The live app is hosted on Streamlit and can take a few seconds to wake up.</p>
+          <div class="group-body">
+            <div class="shots">
+              <figure>
+                <img src="img/rm-seat-protection.webp" width="1100" height="900" loading="lazy" alt="Seat protection page: sliders for seats, demand variability and forecast bias, with EMSR-b earning 14.5% more revenue than first-come-first-served.">
+                <figcaption>Seat protection: EMSR-b against first-come-first-served, with forecast bias as a slider.</figcaption>
+              </figure>
+              <figure>
+                <img src="img/rm-forecast-monitor.webp" width="1100" height="730" loading="lazy" alt="Forecast monitor page: a table of forecast bias by market and booking window, with one segment flagged at minus 17.2 percent.">
+                <figcaption>Forecast monitor: a market and booking window with a hidden bias is flagged even though overall error looks small.</figcaption>
+              </figure>
+            </div>
+            <p class="alt"><a href="https://airline-rm-toolkit-hx6qhavyqb3avitxnqvlw9.streamlit.app/">Open the live app</a> or <a href="https://github.com/pallavibekal/airline-rm-toolkit">read the code</a>.</p>
+          </div>
+        </div>
+      </section>
+
       <section id="research" aria-labelledby="research-h">
         <h2 id="research-h">Research</h2>
         <p class="section-intro">Talks, posters and papers from my work at NYU Abu Dhabi.</p>
@@ -342,6 +394,29 @@
     </footer>
   </div>
 
+  <script>
+  (function () {
+    var frame = document.getElementById('slider-frame');
+    var open = document.getElementById('slider-open');
+    var tabs = document.querySelectorAll('.tab');
+    tabs.forEach(function (b) {
+      b.addEventListener('click', function () {
+        tabs.forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+        frame.src = b.getAttribute('data-src');
+        open.href = b.getAttribute('data-src');
+      });
+    });
+    var gate = document.getElementById('globe-gate');
+    document.getElementById('globe-load').addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.className = 'frame globe';
+      f.title = 'Interactive globe of EMIRS surface temperature';
+      f.setAttribute('sandbox', 'allow-scripts');
+      f.src = 'dashboards/emirs_globe.html';
+      gate.replaceWith(f);
+    });
+  })();
+  </script>
   <script>
   (function () {
     var svg = document.getElementById('diurnal');

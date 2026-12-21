@@ -243,3 +243,45 @@ figure.diurnal .legend { display: none; }
   html { scroll-behavior: auto; }
   .obs { animation: none; stroke-dashoffset: 0; }
 }
+
+/* Dashboards */
+.embed { padding: 28px 0 8px; border-top: 1px solid var(--rule); }
+.embed:first-child { border-top: 0; padding-top: 8px; }
+.embed h4 { font-size: 1.1rem; font-weight: 700; letter-spacing: -0.005em; }
+.embed .desc { max-width: 46rem; margin-top: 6px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 12px; }
+.tab, .load {
+  font: 600 0.95rem/1 var(--sans);
+  color: var(--ink);
+  background: transparent;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+.tab[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.tab:hover:not([aria-pressed="true"]), .load:hover { border-color: var(--heat); color: var(--heat); }
+.tab:focus-visible, .load:focus-visible { outline: 3px solid var(--heat); outline-offset: 2px; }
+.frame { display: block; width: 100%; border: 1px solid var(--rule); background: #fff; }
+.frame.tall { height: 1040px; }
+.frame.globe { height: 640px; background: #000; margin-top: 14px; }
+.frame-gate {
+  display: grid; place-items: center;
+  height: 320px; margin-top: 14px;
+  background: #101828; border: 1px solid var(--rule);
+}
+.frame-gate .load { color: #fff; border-color: #fff; }
+.frame-gate .load:hover { color: #fff; border-color: var(--heat); background: var(--heat); }
+.alt { margin-top: 10px; font-size: 0.98rem; color: var(--slate); }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+.shots figure { margin: 0; }
+.shots img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+.shots figcaption { margin-top: 10px; font-size: 0.98rem; color: var(--slate); max-width: 34rem; }
+.frame-scroll { overflow-x: auto; border: 1px solid var(--rule); background: #fff; }
+.frame-scroll .frame { border: 0; min-width: 780px; }
+.swipe { display: none; margin-top: 8px; font-size: 0.92rem; color: var(--slate); }
+@media (max-width: 820px) { .swipe { display: block; } }
+@media (max-width: 760px) {
+  .shots { grid-template-columns: 1fr; }
+  .frame.globe { height: 520px; }
+}
