@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pallavi Krishna | Data scientist, Abu Dhabi</title>
+  <meta name="description" content="Pallavi Krishna is a data scientist in Abu Dhabi. She models Emirates Mars Mission data at NYU Abu Dhabi and has led analytics for a delivery start-up.">
+  <link rel="canonical" href="https://www.pallavikrishnadata.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pallavi Krishna | Data scientist, Abu Dhabi">
+  <meta property="og:description" content="Mars surface temperature models, customer analytics and statistics. Based in Abu Dhabi.">
+  <meta property="og:url" content="https://www.pallavikrishnadata.com/">
+  <meta name="theme-color" content="#f2f3f5">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Pallavi Krishna",
+    "jobTitle": "Data scientist",
+    "url": "https://www.pallavikrishnadata.com/",
+    "address": { "@type": "PostalAddress", "addressLocality": "Abu Dhabi", "addressCountry": "AE" },
+    "sameAs": [
+      "https://www.linkedin.com/in/pallavikrish/",
+      "https://github.com/pallavibekal",
+      "https://medium.com/@pallavikrishna"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="wrap">
+    <header class="top">
+      <a class="mark" href="#top">Pallavi Krishna</a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <h1>Pallavi Krishna</h1>
+        <p class="role">Data scientist in Abu Dhabi</p>
+        <p class="lede">I build and test models on data from the Emirates Mars Mission at NYU Abu Dhabi. Before that I led data science at a delivery start-up, and I worked in software engineering at TCS and Unisys before moving into data.</p>
+        <p class="hero-links">
+          <a href="#work">See my work</a>
+          <a href="#contact">Get in touch</a>
+        </p>
+
+        <figure class="diurnal">
+          <svg id="diurnal" viewBox="0 0 1200 395" role="img" aria-labelledby="diurnal-title diurnal-desc">
+            <title id="diurnal-title">Schematic of surface temperature across a Martian day</title>
+            <desc id="diurnal-desc">Two curves over 24 hours of local time. The spacecraft observation is warmer than the climate model at night and colder in the afternoon and at dusk. The curves are illustrative, not data.</desc>
+          </svg>
+          <p class="legend" aria-hidden="true"><span class="k-obs">Spacecraft observation</span><span class="k-model">Climate model</span></p>
+          <figcaption>The question behind much of my Mars work: across a Martian day, where do spacecraft observations and a climate model disagree? Illustration only, not plotted data.</figcaption>
+        </figure>
+      </section>
+
+      <section id="work" aria-labelledby="work-h">
+        <h2 id="work-h">Work</h2>
+        <p class="section-intro">Projects from research, industry and my master's programme. Each shows the problem, what I did and the tools I used.</p>
+
+        <div class="group">
+          <h3>Mars surface temperature and spectra</h3>
+          <p class="context">Mars Research Lab, NYU Abu Dhabi, using data from the Emirates Mars Mission and its infrared spectrometer, EMIRS</p>
+          <div class="group-body">
+            <article class="row">
+              <div>
+                <h4>Predicting Mars surface temperature with a neural network</h4>
+                <p class="desc">A baseline neural network trained on 17,826 EMIRS observations predicts surface temperature with R&sup2; 0.978 and RMSE 4.18 K on held-out data. Mutual information and SHAP show which inputs drive the gap between the observations and a physics-based climate model. Presented as a poster at NSSC 2026.</p>
+              </div>
+              <p class="tools">Keras and TensorFlow, SHAP</p>
+            </article>
+            <article class="row">
+              <div>
+                <h4>Comparing EMIRS with the Mars Climate Database, Mars years 36 to 38</h4>
+                <p class="desc">First-author manuscript in preparation. It compares spacecraft surface temperatures with the Mars Climate Database at every local time, in four seasonal windows over three Mars years.</p>
+              </div>
+              <p class="tools">Python, HPC</p>
+            </article>
+            <article class="row">
+              <div>
+                <h4>Data pipelines for EMIRS</h4>
+                <p class="desc">An ETL pipeline over 12,742 files cut season-based data queries from minutes to seconds. Multi-mission pipelines raised the correlation between maps from different missions by about 50%.</p>
+              </div>
+              <p class="tools">Python, HPC</p>
+            </article>
+            <article class="row">
+              <div>
+                <h4>Searching for methane with EMIRS and TES</h4>
+                <p class="desc">Cleaned and clustered spectrometer data from two missions to look for methane signatures on Mars.</p>
+              </div>
+              <p class="tools">Python, k-means, astropy, HPC (Jubail)</p>
+            </article>
+            <article class="row">
+              <div>
+                <h4>Thermal inertia: EMIRS against established datasets</h4>
+                <p class="desc">Validated EMIRS measurements against established datasets, using the KRC thermal model run as HPC job arrays.</p>
+              </div>
+              <p class="tools">KRC model, HPC job arrays</p>
+            </article>
+            <article class="row">
+              <div>
+                <h4>Searching for impact signatures in EMIRS data</h4>
+                <p class="desc">Exploratory analysis of EMIRS observations to look for signatures of impacts.</p>
+              </div>
+              <p class="tools">Python, Plotly, Matplotlib, JMARS</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="group">
+          <h3>Product and customer analytics</h3>
+          <p class="context">Voosh, a delivery start-up backed by Y Combinator (YC21), 2022</p>
+          <div class="group-body">
+            <article class="row">
+              <div>
+                <h4>Automated KPI reporting</h4>
+                <p class="desc">Built daily, weekly and monthly KPI reports with email alerts on Google Cloud. Response times for leadership dashboards fell by more than 60%.</p>
+              </div>
+              <p class="tools">Python, MySQL, BigQuery, Google Cloud Storage, Looker Studio</p>
+            </article>
+            <article class="row">
+              <div>
+                <h4>Customer segmentation and campaign impact</h4>
+                <p class="desc">Segmented customers to support personalised campaigns and linked marketing activity to revenue, improving campaign effectiveness by 19%.</p>
+              </div>
+              <p class="tools">Segmentation, campaign analysis</p>
+            </article>
+            <article class="row">
+              <div>
+                <h4>Delivery coverage and efficiency</h4>
+                <p class="desc">A k-means model of customer locations expanded delivery coverage by 30%. A/B tests on orders per delivery run guided changes to delivery efficiency.</p>
+              </div>
+              <p class="tools">k-means, A/B testing</p>
+            </article>
+            <article class="row">
+              <div>
+                <h4>Customer satisfaction and NPS tracking</h4>
+                <p class="desc">NPS and feedback dashboards so leadership could track customer sentiment and act on it.</p>
+              </div>
+              <p class="tools">Dashboards</p>
+            </article>
+            <article class="row">
+              <div>
+                <h4>Revenue and drop-off analysis from app behaviour</h4>
+                <p class="desc">Analysed how customers used the app to find ways to raise revenue, and built real-time item tracking to reduce revenue lost to stock shortages.</p>
+              </div>
+              <p class="tools">Looker Studio, CleverTap, Google Analytics, WebEngage, Excel</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="group">
+          <h3>Revenue management and forecasting</h3>
+          <p class="context">Personal projects on synthetic data, built to show the methods and the judgement around them</p>
+          <div class="group-body">
+            <article class="row">
+              <div>
+                <h4>Airline revenue management toolkit</h4>
+                <p class="desc">An interactive app with four pages: seat protection, overbooking, forecast bias monitoring and A/B test sizing for optimiser changes. In a simulation of 20,000 flights, EMSR-b seat protection earns about 14% more than first-come-first-served when the forecast is right, and the advantage turns negative when demand is over-forecast by 30%. The takeaway: forecast calibration matters as much as the optimiser. Next step: estimate demand from real US route data.</p>
+                <p class="desc"><a href="https://airline-rm-toolkit-hx6qhavyqb3avitxnqvlw9.streamlit.app/">Open the live app</a> or <a href="https://github.com/pallavibekal/airline-rm-toolkit">read the code</a>.</p>
+              </div>
+              <p class="tools">Python, NumPy, SciPy, Streamlit, Monte Carlo simulation</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="group">
+          <h3>Statistics, forecasting and team projects</h3>
+          <p class="context">London School of Economics and Hasselt University</p>
+          <div class="group-body">
+            <article class="row">
+              <div>
+                <h4>Impedance signals and cell treatment (team project)</h4>
+                <p class="desc">A team of seven built a reproducible Python pipeline from raw impedance-cytometry recordings to a local dashboard for an industry client. Validation split whole recordings, so cells from one recording never appear in both training and test data. The report says plainly what the data supports for whole populations and what it does not for single cells. My part: data import and metadata mapping, and part of the dashboard.</p>
+              </div>
+              <p class="tools">Python, scikit-learn, XGBoost, PyTorch, SHAP, Optuna, Streamlit</p>
+            </article>
+            <article class="row">
+              <div>
+                <h4>Forecasting London cycling</h4>
+                <p class="desc">Used forecasting and regression on London cycling data to find risks to city targets. Built interactive dashboards and explained the results to non-technical stakeholders.</p>
+              </div>
+              <p class="tools">Tableau, forecasting, regression</p>
+            </article>
+            <article class="row">
+              <div>
+                <h4>Climate interventions and pear quality</h4>
+                <p class="desc">Used mixed models, PCA and LDA to study how climate intervention strategies affect pear quality and size.</p>
+              </div>
+              <p class="tools">R, LaTeX</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" aria-labelledby="research-h">
+        <h2 id="research-h">Research</h2>
+        <p class="section-intro">Talks, posters and papers from my work at NYU Abu Dhabi.</p>
+        <div class="pubs">
+          <article class="pub">
+            <p class="kind pending">Manuscript in preparation</p>
+            <p>Krishna, P., Atri, D., Smith, M.D., Edwards, C.S., Deighan, J. and AlSaeed, N. (2026). <span class="title">A Global, All-Local-Time Comparison of Martian Surface Temperatures From the Emirates Mars Mission With the Mars Climate Database, Mars Years 36-38.</span> For JGR: Planets.</p>
+          </article>
+          <article class="pub">
+            <p class="kind">Talk</p>
+            <p>Krishna, P., Atri, D. and EMM Science Team (2026). <span class="title">Diurnal Variation of the Surface Temperature of Mars with the Emirates Mars Mission: A Comparison with Mars Climate Database.</span> National Space Sciences Conference (NSSC 2026).</p>
+          </article>
+          <article class="pub">
+            <p class="kind">Poster</p>
+            <p>Krishna, P., Atri, D. and EMM Science Team (2026). <span class="title">Artificial Neural Network Prediction of Mars Surface Temperature from Emirates Mars Mission EMIRS Observations.</span> NSSC 2026.</p>
+          </article>
+          <article class="pub">
+            <p class="kind">Conference abstract</p>
+            <p>Atri, D. and Krishna, P. <span class="title">Nighttime Thermal Discrepancies Between EMM/EMIRS and Mars PCM during MY 36-37.</span></p>
+          </article>
+          <article class="pub">
+            <p class="kind">Poster</p>
+            <p>Krishna, P., Atri, D., Dhuri, D.B., Lee, J., Krishnan, G. and EMM Team (2025). <span class="title">A Search for Methane on Mars with EMM/EMIRS and MGS/TES.</span></p>
+          </article>
+          <article class="pub">
+            <p class="kind">Manuscript draft</p>
+            <p>Atri, D., Krishna, P., Dhuri, D.B., Lee, J., Krishnan, G. and Smith, M.D. (2025). <span class="title">A Search for Methane on Mars with EMM/EMIRS and MGS/TES.</span> Draft of June 2025.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-h">
+        <h2 id="experience-h">Experience and education</h2>
+        <div class="timeline">
+          <article class="job">
+            <p class="when">Feb 2024 to now</p>
+            <div>
+              <h4>Research Data Analyst</h4>
+              <p class="where">Mars Research Lab, NYU Abu Dhabi (freelance from June 2023)</p>
+            </div>
+          </article>
+          <article class="job">
+            <p class="when">Nov 2022 to May 2023</p>
+            <div>
+              <h4>Data Analyst</h4>
+              <p class="where">London School of Economics Analytics Accelerator</p>
+            </div>
+          </article>
+          <article class="job">
+            <p class="when">Feb to Oct 2022</p>
+            <div>
+              <h4>Lead Data Scientist</h4>
+              <p class="where">Voosh, a Y Combinator (YC21) start-up</p>
+            </div>
+          </article>
+          <article class="job">
+            <p class="when">Dec 2019 to Feb 2022</p>
+            <div>
+              <h4>Teaching Assistant and Research Intern</h4>
+              <p class="where">Indian Institute of Science, Praxis Business School and Learnbay</p>
+              <p class="note">Delivered statistics, machine learning and AI projects on time-series, image, audio, video and tabular data, and supported teaching in exploratory data analysis and mathematics for machine learning.</p>
+            </div>
+          </article>
+          <article class="job">
+            <p class="when">2012 to 2014</p>
+            <div>
+              <h4>Technical Lead Consultant</h4>
+              <p class="where">Unisys India</p>
+              <p class="note">Designed reusable frameworks and automation that cut delivery times by 30%.</p>
+            </div>
+          </article>
+          <article class="job">
+            <p class="when">2002 to 2007</p>
+            <div>
+              <h4>Programmer and IT Analyst</h4>
+              <p class="where">Tata Consultancy Services, for Ford Australia</p>
+              <p class="note">Delivered automated reporting and led SOX audit and compliance work.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="timeline">
+          <article class="job">
+            <p class="when">2024 to 2027</p>
+            <div>
+              <h4>MSc Statistics and Data Science</h4>
+              <p class="where">Hasselt University, Belgium (in progress)</p>
+            </div>
+          </article>
+          <article class="job">
+            <p class="when">2023</p>
+            <div>
+              <h4>Certified Data Analyst, with distinction</h4>
+              <p class="where">London School of Economics</p>
+            </div>
+          </article>
+          <article class="job">
+            <p class="when">2022</p>
+            <div>
+              <h4>Postgraduate Certificate in Computational Data Science, grade A+</h4>
+              <p class="where">Indian Institute of Science</p>
+            </div>
+          </article>
+          <article class="job">
+            <p class="when">2002</p>
+            <div>
+              <h4>BE Instrumentation Technology, first class with distinction</h4>
+              <p class="where">SJCE, Visvesvaraya Technological University</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="toolkit">
+          <p><strong>Modelling.</strong> Regression, classification, clustering, neural networks, random forest, XGBoost, SHAP, forecasting, A/B testing.</p>
+          <p><strong>Programming and data.</strong> Python (pandas, NumPy, scikit-learn), SQL, R, BigQuery, high-performance computing.</p>
+          <p><strong>Cloud and dashboards.</strong> Google Cloud Platform, Tableau, Looker Studio, Matplotlib. Working knowledge of Azure, PySpark and Dask.</p>
+        </div>
+      </section>
+
+      <section id="contact" class="contact" aria-labelledby="contact-h">
+        <h2 id="contact-h">Contact</h2>
+        <p class="section-intro">I am looking for data science roles in Abu Dhabi and the UAE.</p>
+        <a class="big" href="mailto:pallavibekal@gmail.com">pallavibekal@gmail.com</a>
+        <p class="links">
+          <a href="https://www.linkedin.com/in/pallavikrish/">LinkedIn</a>
+          <a href="https://github.com/pallavibekal">GitHub</a>
+          <a href="https://medium.com/@pallavikrishna">Medium</a>
+        </p>
+        <p class="where">Based in Abu Dhabi, United Arab Emirates.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Pallavi Krishna</p>
+    </footer>
+  </div>
+
+  <script>
+  (function () {
+    var svg = document.getElementById('diurnal');
+    if (!svg) return;
+
+    var X = function (h) { return 60 + h / 24 * 1080; };
+    var Y = function (t) { return 290 - t * 240; };
+
+    var raw = function (h) {
+      return 0.55 * Math.cos(2 * Math.PI * (h - 13.2) / 24) +
+             0.33 * Math.cos(4 * Math.PI * (h - 11.6) / 24);
+    };
+    var lo = Infinity, hi = -Infinity, i;
+    for (i = 0; i <= 480; i++) { var v = raw(i / 20); if (v < lo) lo = v; if (v > hi) hi = v; }
+    var model = function (h) { return (raw(h) - lo) / (hi - lo); };
+
+    var keys = [[0, 0.06], [5, 0.07], [8, 0.015], [11, 0], [14, -0.05], [17.5, -0.10], [20, -0.02], [24, 0.06]];
+    var gap = function (h) {
+      for (var k = 0; k < keys.length - 1; k++) {
+        var a = keys[k][0], x = keys[k][1], b = keys[k + 1][0], y = keys[k + 1][1];
+        if (h >= a && h <= b) {
+          var t = (1 - Math.cos(Math.PI * (h - a) / (b - a))) / 2;
+          return x + (y - x) * t;
+        }
+      }
+      return 0;
+    };
+    var obs = function (h) { return model(h) + gap(h) * 1.8; };
+
+    var step = 0.1, hours = [];
+    for (i = 0; i <= 240; i++) hours.push(i * step);
+
+    var pt = function (h, f) { return X(h).toFixed(1) + ',' + Y(f(h)).toFixed(1); };
+    var linePath = function (f) { return 'M' + hours.map(function (h) { return pt(h, f); }).join(' L'); };
+
+    // Shaded gaps between the curves, one polygon per run of the same sign.
+    var runs = [], cur = null;
+    hours.forEach(function (h) {
+      var d = obs(h) - model(h);
+      var sign = d > 0.002 ? 1 : (d < -0.002 ? -1 : 0);
+      if (sign === 0) { cur = null; return; }
+      if (!cur || cur.sign !== sign) { cur = { sign: sign, hs: [] }; runs.push(cur); }
+      cur.hs.push(h);
+    });
+    var fills = runs.filter(function (r) { return r.hs.length > 3; }).map(function (r) {
+      var top = r.hs.map(function (h) { return pt(h, obs); });
+      var bottom = r.hs.slice().reverse().map(function (h) { return pt(h, model); });
+      var cls = r.sign > 0 ? 'fill-warm' : 'fill-cold';
+      return '<path class="' + cls + '" d="M' + top.join(' L') + ' L' + bottom.join(' L') + ' Z"/>';
+    });
+
+    var out = [];
+    [0, 6, 12, 18, 24].forEach(function (h) {
+      out.push('<line class="gridline" x1="' + X(h) + '" x2="' + X(h) + '" y1="30" y2="335"/>');
+    });
+    out = out.concat(fills);
+    out.push('<line class="axis" x1="60" x2="1140" y1="335" y2="335"/>');
+    out.push('<path class="model" d="' + linePath(model) + '"/>');
+    out.push('<path class="obs" pathLength="1" d="' + linePath(obs) + '"/>');
+
+    [['00:00', 0], ['06:00', 6], ['12:00', 12], ['18:00', 18], ['24:00', 24]].forEach(function (t) {
+      var anchor = t[1] === 0 ? 'start' : (t[1] === 24 ? 'end' : 'middle');
+      out.push('<text class="svg-text" x="' + X(t[1]) + '" y="360" text-anchor="' + anchor + '">' + t[0] + '</text>');
+    });
+    out.push('<text class="svg-text note" x="1140" y="385" text-anchor="end">Local time on Mars</text>');
+
+    out.push('<text class="svg-text note heat" x="' + X(0.6) + '" y="' + (Y(obs(0.6)) - 18) + '">Spacecraft observation</text>');
+    out.push('<text class="svg-text note ink" x="' + X(21) + '" y="' + (Y(model(21)) + 36) + '">Climate model</text>');
+    out.push('<text class="svg-text note heat" x="' + X(0.3) + '" y="318">Warmer than the model at night</text>');
+    out.push('<text class="svg-text note night" x="' + X(15.4) + '" y="' + (Y(model(15.4)) - 24) + '">Colder in the afternoon and at dusk</text>');
+
+    svg.insertAdjacentHTML('beforeend', out.join(''));
+  })();
+  </script>
+</body>
+</html>
