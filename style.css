@@ -285,3 +285,19 @@ figure.diurnal .legend { display: none; }
   .shots { grid-template-columns: 1fr; }
   .frame.globe { height: 520px; }
 }
+
+/* Easier reading */
+details.more { margin-top: 4px; }
+details.more > summary {
+  list-style: none; cursor: pointer;
+  display: inline-block; margin: 14px 0 4px;
+  font: 600 0.98rem/1 var(--sans); color: var(--night);
+  padding: 9px 14px; border: 1.5px solid var(--night); border-radius: 999px;
+}
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::before { content: "+ "; }
+details.more[open] > summary::before { content: "\2212  "; }
+details.more > summary:hover { color: var(--heat); border-color: var(--heat); }
+details.more > summary:focus-visible { outline: 3px solid var(--heat); outline-offset: 2px; }
+.pub .ptitle { font-family: var(--sans); font-weight: 600; font-size: 1.05rem; line-height: 1.35; color: var(--ink); }
+.pub .meta { margin-top: 4px; font-size: 0.95rem; color: var(--slate); }

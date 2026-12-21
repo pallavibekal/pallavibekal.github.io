@@ -51,7 +51,7 @@
       <section class="hero" id="top">
         <h1>Pallavi Krishna</h1>
         <p class="role">Data scientist in Abu Dhabi</p>
-        <p class="lede">I build and test models on data from the Emirates Mars Mission at NYU Abu Dhabi. Before that I led data science at a delivery start-up, and I worked in software engineering at TCS and Unisys before moving into data.</p>
+        <p class="lede">I build and test models on Emirates Mars Mission data at NYU Abu Dhabi. Before that I led data science at a delivery start-up.</p>
         <p class="hero-links">
           <a href="#work">See my work</a>
           <a href="#contact">Get in touch</a>
@@ -69,136 +69,141 @@
 
       <section id="work" aria-labelledby="work-h">
         <h2 id="work-h">Work</h2>
-        <p class="section-intro">Projects from research, industry and my master's programme. Each shows the problem, what I did and the tools I used.</p>
+        <p class="section-intro">Selected projects from research, industry and my master's.</p>
 
         <div class="group">
           <h3>Mars surface temperature and spectra</h3>
-          <p class="context">Mars Research Lab, NYU Abu Dhabi, using data from the Emirates Mars Mission and its infrared spectrometer, EMIRS</p>
+          <p class="context">Mars Research Lab, NYU Abu Dhabi</p>
           <div class="group-body">
             <article class="row">
               <div>
                 <h4>Predicting Mars surface temperature with a neural network</h4>
-                <p class="desc">A baseline neural network trained on 17,826 EMIRS observations predicts surface temperature with R&sup2; 0.978 and RMSE 4.18 K on held-out data. Mutual information and SHAP show which inputs drive the gap between the observations and a physics-based climate model. Presented as a poster at NSSC 2026.</p>
+                <p class="desc">A neural network trained on 17,826 EMIRS observations reaches R&sup2; 0.978 and RMSE 4.18 K. SHAP shows what drives the gap with a climate model.</p>
               </div>
               <p class="tools">Keras and TensorFlow, SHAP</p>
             </article>
             <article class="row">
               <div>
-                <h4>Comparing EMIRS with the Mars Climate Database, Mars years 36 to 38</h4>
-                <p class="desc">First-author manuscript in preparation. It compares spacecraft surface temperatures with the Mars Climate Database at every local time, in four seasonal windows over three Mars years.</p>
+                <h4>EMIRS against the Mars Climate Database</h4>
+                <p class="desc">First-author paper in preparation. Compares spacecraft and model temperatures at every local time over three Mars years.</p>
               </div>
               <p class="tools">Python, HPC</p>
             </article>
             <article class="row">
               <div>
                 <h4>Data pipelines for EMIRS</h4>
-                <p class="desc">An ETL pipeline over 12,742 files cut season-based data queries from minutes to seconds. Multi-mission pipelines raised the correlation between maps from different missions by about 50%.</p>
+                <p class="desc">An ETL pipeline over 12,742 files cut data queries from minutes to seconds. Multi-mission pipelines raised cross-mission map correlation by about 50%.</p>
               </div>
               <p class="tools">Python, HPC</p>
             </article>
+            <details class="more">
+              <summary>Three more Mars projects</summary>
             <article class="row">
               <div>
                 <h4>Searching for methane with EMIRS and TES</h4>
-                <p class="desc">Cleaned and clustered spectrometer data from two missions to look for methane signatures on Mars.</p>
+                <p class="desc">Cleaned and clustered spectra from two missions.</p>
               </div>
-              <p class="tools">Python, k-means, astropy, HPC (Jubail)</p>
+              <p class="tools">Python, k-means, astropy, HPC</p>
             </article>
             <article class="row">
               <div>
-                <h4>Thermal inertia: EMIRS against established datasets</h4>
-                <p class="desc">Validated EMIRS measurements against established datasets, using the KRC thermal model run as HPC job arrays.</p>
+                <h4>Thermal inertia against established datasets</h4>
+                <p class="desc">Validated EMIRS measurements with the KRC thermal model run as HPC job arrays.</p>
               </div>
-              <p class="tools">KRC model, HPC job arrays</p>
+              <p class="tools">KRC model, HPC</p>
             </article>
             <article class="row">
               <div>
-                <h4>Searching for impact signatures in EMIRS data</h4>
-                <p class="desc">Exploratory analysis of EMIRS observations to look for signatures of impacts.</p>
+                <h4>Impact signatures in EMIRS data</h4>
+                <p class="desc">Exploratory analysis of EMIRS observations.</p>
               </div>
-              <p class="tools">Python, Plotly, Matplotlib, JMARS</p>
+              <p class="tools">Python, Plotly, JMARS</p>
             </article>
+            </details>
           </div>
         </div>
 
         <div class="group">
           <h3>Product and customer analytics</h3>
-          <p class="context">Voosh, a delivery start-up backed by Y Combinator (YC21), 2022</p>
+          <p class="context">Voosh, a Y Combinator (YC21) delivery start-up, 2022</p>
           <div class="group-body">
             <article class="row">
               <div>
                 <h4>Automated KPI reporting</h4>
-                <p class="desc">Built daily, weekly and monthly KPI reports with email alerts on Google Cloud. Response times for leadership dashboards fell by more than 60%.</p>
+                <p class="desc">Daily, weekly and monthly KPI reports with email alerts on Google Cloud. Dashboard response times fell by over 60%.</p>
               </div>
-              <p class="tools">Python, MySQL, BigQuery, Google Cloud Storage, Looker Studio</p>
+              <p class="tools">Python, MySQL, BigQuery, Looker Studio</p>
             </article>
             <article class="row">
               <div>
-                <h4>Customer segmentation and campaign impact</h4>
-                <p class="desc">Segmented customers to support personalised campaigns and linked marketing activity to revenue, improving campaign effectiveness by 19%.</p>
+                <h4>Customer segmentation</h4>
+                <p class="desc">Segments for personalised campaigns improved campaign effectiveness by 19%.</p>
               </div>
               <p class="tools">Segmentation, campaign analysis</p>
             </article>
             <article class="row">
               <div>
-                <h4>Delivery coverage and efficiency</h4>
-                <p class="desc">A k-means model of customer locations expanded delivery coverage by 30%. A/B tests on orders per delivery run guided changes to delivery efficiency.</p>
+                <h4>Delivery coverage</h4>
+                <p class="desc">A k-means model of customer locations expanded delivery coverage by 30%. A/B tests guided delivery changes.</p>
               </div>
               <p class="tools">k-means, A/B testing</p>
             </article>
+            <details class="more">
+              <summary>Two more Voosh projects</summary>
             <article class="row">
               <div>
-                <h4>Customer satisfaction and NPS tracking</h4>
-                <p class="desc">NPS and feedback dashboards so leadership could track customer sentiment and act on it.</p>
+                <h4>NPS and feedback dashboards</h4>
+                <p class="desc">Let leadership track customer sentiment and act on it.</p>
               </div>
               <p class="tools">Dashboards</p>
             </article>
             <article class="row">
               <div>
-                <h4>Revenue and drop-off analysis from app behaviour</h4>
-                <p class="desc">Analysed how customers used the app to find ways to raise revenue, and built real-time item tracking to reduce revenue lost to stock shortages.</p>
+                <h4>Revenue and stock tracking</h4>
+                <p class="desc">Analysis of app behaviour to raise revenue, and real-time item tracking to reduce losses from stock shortages.</p>
               </div>
-              <p class="tools">Looker Studio, CleverTap, Google Analytics, WebEngage, Excel</p>
+              <p class="tools">Looker Studio, CleverTap, Google Analytics</p>
             </article>
+            </details>
           </div>
         </div>
 
         <div class="group">
           <h3>Revenue management and forecasting</h3>
-          <p class="context">Personal projects on synthetic data, built to show the methods and the judgement around them</p>
+          <p class="context">Personal project on synthetic data</p>
           <div class="group-body">
             <article class="row">
               <div>
                 <h4>Airline revenue management toolkit</h4>
-                <p class="desc">An interactive app with four pages: seat protection, overbooking, forecast bias monitoring and A/B test sizing for optimiser changes. In a simulation of 20,000 flights, EMSR-b seat protection earns about 14% more than first-come-first-served when the forecast is right, and the advantage turns negative when demand is over-forecast by 30%. The takeaway: forecast calibration matters as much as the optimiser. Next step: estimate demand from real US route data.</p>
-                <p class="desc"><a href="https://airline-rm-toolkit-hx6qhavyqb3avitxnqvlw9.streamlit.app/">Open the live app</a> or <a href="https://github.com/pallavibekal/airline-rm-toolkit">read the code</a>.</p>
+                <p class="desc">Four-page app on seat protection, overbooking, forecast bias and A/B test sizing. EMSR-b earns about 14% more than first-come-first-served, but loses its edge when demand is over-forecast by 30%. <a href="#dashboards">See the dashboards</a>.</p>
               </div>
-              <p class="tools">Python, NumPy, SciPy, Streamlit, Monte Carlo simulation</p>
+              <p class="tools">Python, SciPy, Streamlit</p>
             </article>
           </div>
         </div>
 
         <div class="group">
-          <h3>Statistics, forecasting and team projects</h3>
+          <h3>Statistics and team projects</h3>
           <p class="context">London School of Economics and Hasselt University</p>
           <div class="group-body">
             <article class="row">
               <div>
-                <h4>Impedance signals and cell treatment (team project)</h4>
-                <p class="desc">A team of seven built a reproducible Python pipeline from raw impedance-cytometry recordings to a local dashboard for an industry client. Validation split whole recordings, so cells from one recording never appear in both training and test data. The report says plainly what the data supports for whole populations and what it does not for single cells. My part: data import and metadata mapping, and part of the dashboard.</p>
+                <h4>Impedance signals and cell treatment</h4>
+                <p class="desc">Team of seven. Built a reproducible pipeline and local dashboard from raw impedance-cytometry recordings for an industry client. Validation split whole recordings to avoid leakage. My part: data import, metadata mapping and part of the dashboard.</p>
               </div>
-              <p class="tools">Python, scikit-learn, XGBoost, PyTorch, SHAP, Optuna, Streamlit</p>
+              <p class="tools">Python, scikit-learn, PyTorch, Streamlit</p>
             </article>
             <article class="row">
               <div>
                 <h4>Forecasting London cycling</h4>
-                <p class="desc">Used forecasting and regression on London cycling data to find risks to city targets. Built interactive dashboards and explained the results to non-technical stakeholders.</p>
+                <p class="desc">Forecasting and regression to find risks to city targets, with Tableau dashboards for non-technical stakeholders.</p>
               </div>
-              <p class="tools">Tableau, forecasting, regression</p>
+              <p class="tools">Tableau, regression</p>
             </article>
             <article class="row">
               <div>
                 <h4>Climate interventions and pear quality</h4>
-                <p class="desc">Used mixed models, PCA and LDA to study how climate intervention strategies affect pear quality and size.</p>
+                <p class="desc">Mixed models, PCA and LDA on how climate interventions affect pear quality and size.</p>
               </div>
               <p class="tools">R, LaTeX</p>
             </article>
@@ -208,28 +213,28 @@
 
       <section id="dashboards" aria-labelledby="dashboards-h">
         <h2 id="dashboards-h">Dashboards</h2>
-        <p class="section-intro">Interactive tools I built. The Mars dashboards use public data from the Emirates Mars Mission. The airline dashboards use synthetic data.</p>
+        <p class="section-intro">Interactive tools. Mars uses public EMIRS data. Airline uses synthetic data.</p>
 
         <div class="group">
           <h3>Mars observation coverage</h3>
-          <p class="context">Public EMIRS data from the Emirates Mars Mission. Ls is the angle that marks the Martian season.</p>
+          <p class="context">Ls is the angle that marks the Martian season.</p>
           <div class="group-body">
             <article class="embed">
-              <h4>Which 20 degrees of Ls give the best day and night coverage?</h4>
-              <p class="desc">Slide a 20-degree window through the Martian year to see how much of the planet between 50&deg;S and 50&deg;N EMIRS observed by day and by night. The buttons jump to the best window for each season. I used it to choose the seasons for comparing observations with a climate model.</p>
+              <h4>Best 20&deg; of Ls for day and night coverage</h4>
+              <p class="desc">Slide a 20&deg; window through the Martian year to see how much of the planet EMIRS covered by day and by night.</p>
               <div class="tabs" role="group" aria-label="Choose a Martian year">
                 <button type="button" class="tab" data-src="dashboards/ls_window_slider_my36.html" aria-pressed="true">Mars year 36</button>
                 <button type="button" class="tab" data-src="dashboards/ls_window_slider_my37.html" aria-pressed="false">Mars year 37</button>
                 <button type="button" class="tab" data-src="dashboards/ls_window_slider_my38.html" aria-pressed="false">Mars year 38</button>
               </div>
               <div class="frame-scroll"><iframe id="slider-frame" class="frame tall" title="Interactive Ls window slider for EMIRS coverage" sandbox="allow-scripts" loading="lazy" src="dashboards/ls_window_slider_my36.html"></iframe></div>
-              <p class="swipe">On a phone, swipe sideways inside the dashboard to see all of it.</p>
+              <p class="swipe">On a phone, swipe sideways inside the dashboard.</p>
               <p class="alt"><a id="slider-open" href="dashboards/ls_window_slider_my36.html">Open this dashboard on its own page</a></p>
             </article>
 
             <article class="embed">
               <h4>EMIRS surface temperature on a globe</h4>
-              <p class="desc">Surface temperature in Mars year 37 for Ls 0 to 20 degrees, by day, on a globe you can rotate and zoom.</p>
+              <p class="desc">Mars year 37, Ls 0 to 20&deg;, daytime. Drag to rotate.</p>
               <div class="frame-gate" id="globe-gate">
                 <button type="button" class="load" id="globe-load">Load the interactive globe (6 MB)</button>
               </div>
@@ -240,16 +245,16 @@
 
         <div class="group">
           <h3>Airline revenue management</h3>
-          <p class="context">Synthetic demand. The live app is hosted on Streamlit and can take a few seconds to wake up.</p>
+          <p class="context">The live app can take a few seconds to wake up.</p>
           <div class="group-body">
             <div class="shots">
               <figure>
                 <img src="img/rm-seat-protection.webp" width="1100" height="900" loading="lazy" alt="Seat protection page: sliders for seats, demand variability and forecast bias, with EMSR-b earning 14.5% more revenue than first-come-first-served.">
-                <figcaption>Seat protection: EMSR-b against first-come-first-served, with forecast bias as a slider.</figcaption>
+                <figcaption>Seat protection: EMSR-b against first-come-first-served.</figcaption>
               </figure>
               <figure>
                 <img src="img/rm-forecast-monitor.webp" width="1100" height="730" loading="lazy" alt="Forecast monitor page: a table of forecast bias by market and booking window, with one segment flagged at minus 17.2 percent.">
-                <figcaption>Forecast monitor: a market and booking window with a hidden bias is flagged even though overall error looks small.</figcaption>
+                <figcaption>Forecast monitor: flags a biased market even when overall error looks small.</figcaption>
               </figure>
             </div>
             <p class="alt"><a href="https://airline-rm-toolkit-hx6qhavyqb3avitxnqvlw9.streamlit.app/">Open the live app</a> or <a href="https://github.com/pallavibekal/airline-rm-toolkit">read the code</a>.</p>
@@ -259,31 +264,31 @@
 
       <section id="research" aria-labelledby="research-h">
         <h2 id="research-h">Research</h2>
-        <p class="section-intro">Talks, posters and papers from my work at NYU Abu Dhabi.</p>
+        <p class="section-intro">Talks, posters and papers from NYU Abu Dhabi.</p>
         <div class="pubs">
           <article class="pub">
             <p class="kind pending">Manuscript in preparation</p>
-            <p>Krishna, P., Atri, D., Smith, M.D., Edwards, C.S., Deighan, J. and AlSaeed, N. (2026). <span class="title">A Global, All-Local-Time Comparison of Martian Surface Temperatures From the Emirates Mars Mission With the Mars Climate Database, Mars Years 36-38.</span> For JGR: Planets.</p>
+            <div><p class="ptitle">A Global, All-Local-Time Comparison of Martian Surface Temperatures From the Emirates Mars Mission With the Mars Climate Database, Mars Years 36-38</p><p class="meta">For JGR: Planets. Krishna, Atri, Smith, Edwards, Deighan and AlSaeed, 2026.</p></div>
           </article>
           <article class="pub">
             <p class="kind">Talk</p>
-            <p>Krishna, P., Atri, D. and EMM Science Team (2026). <span class="title">Diurnal Variation of the Surface Temperature of Mars with the Emirates Mars Mission: A Comparison with Mars Climate Database.</span> National Space Sciences Conference (NSSC 2026).</p>
+            <div><p class="ptitle">Diurnal Variation of the Surface Temperature of Mars with the Emirates Mars Mission: A Comparison with Mars Climate Database</p><p class="meta">NSSC 2026. Krishna, Atri and EMM Science Team.</p></div>
           </article>
           <article class="pub">
             <p class="kind">Poster</p>
-            <p>Krishna, P., Atri, D. and EMM Science Team (2026). <span class="title">Artificial Neural Network Prediction of Mars Surface Temperature from Emirates Mars Mission EMIRS Observations.</span> NSSC 2026.</p>
+            <div><p class="ptitle">Artificial Neural Network Prediction of Mars Surface Temperature from Emirates Mars Mission EMIRS Observations</p><p class="meta">NSSC 2026. Krishna, Atri and EMM Science Team.</p></div>
           </article>
           <article class="pub">
             <p class="kind">Conference abstract</p>
-            <p>Atri, D. and Krishna, P. <span class="title">Nighttime Thermal Discrepancies Between EMM/EMIRS and Mars PCM during MY 36-37.</span></p>
+            <div><p class="ptitle">Nighttime Thermal Discrepancies Between EMM/EMIRS and Mars PCM during MY 36-37</p><p class="meta">Atri and Krishna.</p></div>
           </article>
           <article class="pub">
             <p class="kind">Poster</p>
-            <p>Krishna, P., Atri, D., Dhuri, D.B., Lee, J., Krishnan, G. and EMM Team (2025). <span class="title">A Search for Methane on Mars with EMM/EMIRS and MGS/TES.</span></p>
+            <div><p class="ptitle">A Search for Methane on Mars with EMM/EMIRS and MGS/TES</p><p class="meta">2025. Krishna, Atri, Dhuri, Lee, Krishnan and EMM Team.</p></div>
           </article>
           <article class="pub">
             <p class="kind">Manuscript draft</p>
-            <p>Atri, D., Krishna, P., Dhuri, D.B., Lee, J., Krishnan, G. and Smith, M.D. (2025). <span class="title">A Search for Methane on Mars with EMM/EMIRS and MGS/TES.</span> Draft of June 2025.</p>
+            <div><p class="ptitle">A Search for Methane on Mars with EMM/EMIRS and MGS/TES</p><p class="meta">June 2025. Atri, Krishna, Dhuri, Lee, Krishnan and Smith.</p></div>
           </article>
         </div>
       </section>
@@ -317,25 +322,27 @@
             <div>
               <h4>Teaching Assistant and Research Intern</h4>
               <p class="where">Indian Institute of Science, Praxis Business School and Learnbay</p>
-              <p class="note">Delivered statistics, machine learning and AI projects on time-series, image, audio, video and tabular data, and supported teaching in exploratory data analysis and mathematics for machine learning.</p>
             </div>
           </article>
-          <article class="job">
-            <p class="when">2012 to 2014</p>
-            <div>
-              <h4>Technical Lead Consultant</h4>
-              <p class="where">Unisys India</p>
-              <p class="note">Designed reusable frameworks and automation that cut delivery times by 30%.</p>
-            </div>
-          </article>
-          <article class="job">
-            <p class="when">2002 to 2007</p>
-            <div>
-              <h4>Programmer and IT Analyst</h4>
-              <p class="where">Tata Consultancy Services, for Ford Australia</p>
-              <p class="note">Delivered automated reporting and led SOX audit and compliance work.</p>
-            </div>
-          </article>
+          <details class="more">
+            <summary>Earlier roles, 2002 to 2014</summary>
+            <article class="job">
+              <p class="when">2012 to 2014</p>
+              <div>
+                <h4>Technical Lead Consultant</h4>
+                <p class="where">Unisys India</p>
+                <p class="note">Reusable frameworks that cut delivery times by 30%.</p>
+              </div>
+            </article>
+            <article class="job">
+              <p class="when">2002 to 2007</p>
+              <div>
+                <h4>Programmer and IT Analyst</h4>
+                <p class="where">Tata Consultancy Services, for Ford Australia</p>
+                <p class="note">Automated reporting and SOX compliance.</p>
+              </div>
+            </article>
+          </details>
         </div>
 
         <div class="timeline">
